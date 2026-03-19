@@ -1,0 +1,17 @@
+Inventory Management System
+
+Description:
+This project manages inventory using different Java collections.
+
+Collections Used:
+- HashSet: To store unique products
+- TreeSet: To display sorted products
+- LinkedList: To maintain transaction history
+- Stack: For undo operations
+- Queue: For pending updates
+
+Features:
+- Add Product
+- Display Products
+- Maintain History
+- Sorting using Comparable and Comparator

@@ -1,0 +1,5 @@
+1 Laptop 60000
+2 T-Shirt 800
+3 Book 500
+4 Mobile 15000
+5 Headphones 2000
